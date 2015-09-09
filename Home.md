@@ -6,4 +6,4 @@ My name is Dimple Mirpuri and I'm a student at CUNY New York City College of Tec
 
 ![dimple logo](https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg)
 
-<img src="https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg" align="centre" width="100" height="100">
+<img src="https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg" align="right" width="100" height="100">
