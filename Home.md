@@ -4,4 +4,4 @@
 
 My name is Dimple Mirpuri and I'm a student at CUNY New York City College of Technology majoring in Emerging Media Technology. This repository is strictly for MTEC2280 - Ins & Outs of Physical Computing.
 
-![dimple logo](https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg = 100x100)
+![dimple logo](https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg {width=100px height=100px})
