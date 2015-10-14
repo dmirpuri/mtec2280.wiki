@@ -6,7 +6,9 @@ My name is Dimple Mirpuri and I'm a student at CUNY New York City College of Tec
 
 <!--![dimple logo](https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg)-->
 [[https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg|width=120px]]
-<!--<img src="https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg" align="right" width="150" height="150">-->
+<!--<img src="https://github.com/dmirpuri/mtec2280/blob/master/dmirpuri_logo.jpg" align="right" width="150" height="150">-->   
+     
+
 
 
 ## Homework - Rotary Encoder
