@@ -12,4 +12,4 @@ My name is Dimple Mirpuri and I'm a student at CUNY New York City College of Tec
 
 
 ## Homework - Rotary Encoder
-The game I'd like to modify using the rotary encoder is the classic TIC TAC TOE game. This should be pretty simple. You simply turn the rotary encoder to determine the position of your X or O. Once you have selected the position, you click the rotary encoder to place the X or O. The grid could be a 3x3 or more to make it more challenging. 
+The game I'd like to modify using the rotary encoder is the classic TIC TAC TOE game. This should be pretty simple. You simply turn the rotary encoder to determine the position of your X or O. Once you have selected the position, you click the rotary encoder to place the X or O. The grid could be a 3x3 or more to make it more challenging. The opponent could be a second player or a computer. In case of a computer, it could randomly place it's piece (X or O). 
