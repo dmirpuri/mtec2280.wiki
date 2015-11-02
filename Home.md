@@ -17,5 +17,6 @@ The game I'd like to modify using the rotary encoder is the classic TIC TAC TOE 
 
 ## Classwork - Serial
 [Dimple Mirpuri - Serial Event Code](https://github.com/dmirpuri/mtec2280/blob/master/serialEvent.ino )
+
 Type in W A S D for UP, LEFT, DOWN, RIGHT respectively.
 Carlos and I will be implementing this code in our "Glitch Gone Wild" LCD Game.
