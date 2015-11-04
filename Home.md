@@ -20,3 +20,16 @@ The game I'd like to modify using the rotary encoder is the classic TIC TAC TOE 
 
 Type in W A S D for UP, LEFT, DOWN, RIGHT respectively.
 Carlos and I will be implementing this code in our "Glitch Gone Wild" LCD Game.
+
+
+
+## Game Project using LCD 
+### Team: Dimple & Carlos
+### Game Title: Glitch Gone Wild
+[Arduino Code](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_FinalVersion.ino)
+
+![Game Title](https://github.com/dmirpuri/mtec2280/blob/master/game_title.jpg)
+
+![Game Play](https://github.com/dmirpuri/mtec2280/blob/master/game_play.jpg)
+
+![Check Screen](https://github.com/dmirpuri/mtec2280/blob/master/check_screen.jpg)
