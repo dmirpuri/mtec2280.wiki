@@ -26,7 +26,52 @@ Carlos and I will be implementing this code in our "Glitch Gone Wild" LCD Game.
 ## Game Project using LCD 
 ### Team: Dimple & Carlos
 ### Game Title: Glitch Gone Wild
-[Arduino Code](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_FinalVersion.ino)
+[Arduino Code LCD Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_FinalVersion.ino)
+[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)
+
+### Background Story of Glitch Gone Wild Game
+You work for the bank and things have gone awry. There's a glitch in the system and it seems like you are the only one who has noticed. You have secretly hated banks after all, all they do is take your money. And that gets you upset. Doesn't it?
+But with this new found glitch you can get back at the system!
+What will you choose?
+1. Take all the money. Crafty and selfish huh?
+2. Give the the hard working people their money.
+3. Be a good employee and stop the transactions from happening.
+
+**Solution 1:**
+What a sly fox you are! You played their game and won! You’re rich as can be!
+Go walk out of this joint like the money you are.
+
+**Solution 2:**
+Phew! That was hard wasn't it. At least the people get a second chance eh?
+You're a hero even if no one else notices!
+
+**Solution 3:**
+You've stopped the transactions from happening. You saved the bank billions of dollars.
+And guess what? You got no recognition for it. That's life I guess.
+
+**Losing:**
+Uh-oh you’re screwed, couldn't figure it out on time and can you hear the sirens?
+Yup! Guess you’re going to the slammer Clank
+
+
+### Components used for the LCD version project:
+* [RGB LCD Shield](https://www.adafruit.com/products/714)
+* Arduino UNO
+* Wires
+
+
+### LCD Version
+Input: 4 Push Buttons
+Output: Button input converted to Characters and LCD Backlight color
+[Arduino Code LCD Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_FinalVersion.ino)
+
+
+### Serial Version
+Input: Keyboard Input - 4 Characters = w a s d
+Output: Keyboard input converted to Characters = U D L R (Up, Down, Left, Right)
+[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)
+
+
 
 ![Game Title](https://github.com/dmirpuri/mtec2280/blob/master/game_title.jpg)
 
