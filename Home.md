@@ -66,15 +66,18 @@ Output: Button input converted to Characters and LCD Backlight color
 [Arduino Code LCD Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_FinalVersion.ino)
 
 
-### Serial Version
-Input: Keyboard Input - 4 Characters = w a s d     
-Output: Keyboard input converted to Characters = U D L R (Up, Down, Left, Right)     
-[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)
-
-
 
 ![Game Title](https://github.com/dmirpuri/mtec2280/blob/master/game_title.jpg)
 
 ![Game Play](https://github.com/dmirpuri/mtec2280/blob/master/game_play.jpg)
 
-![Check Screen](https://github.com/dmirpuri/mtec2280/blob/master/check_screen.jpg)
+![Check Screen](https://github.com/dmirpuri/mtec2280/blob/master/check_screen.jpg)     
+
+
+
+### Serial Version
+Input: Keyboard Input - 4 Characters = w a s d     
+Output: Keyboard input converted to Characters = U D L R (Up, Down, Left, Right)     
+[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)     
+
+
