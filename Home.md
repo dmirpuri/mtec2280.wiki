@@ -10,18 +10,23 @@ My name is Dimple Mirpuri and I'm a student at CUNY New York City College of Tec
      
 
 
+## Assignment 1 - IO Worksheet     
+[Dimple Mirpuri - IO Worksheet](https://github.com/dmirpuri/mtec2280/blob/master/Dimple_ioworksheet.pdf)
 
-## Homework - Rotary Encoder
+
+
+## Assignment 2 - Rotary Encoder    
 The game I'd like to modify using the rotary encoder is the classic TIC TAC TOE game. This should be pretty simple. You simply turn the rotary encoder to determine the position of your X or O. Once you have selected the position, you click the rotary encoder to place the X or O. The grid could be a 3x3 or more to make it more challenging. The opponent could be a second player or a computer. In case of a computer, it could randomly place it's piece (X or O).
 
 
-## Classwork - Serial
+## Classwork - Serial     
 [Dimple Mirpuri - Serial Event Code](https://github.com/dmirpuri/mtec2280/blob/master/serialEvent.ino )
 
 Type in W A S D for UP, LEFT, DOWN, RIGHT respectively.
 Carlos and I will be implementing this code in our "Glitch Gone Wild" LCD Game.
 
 
+# Projects       
 
 ## Game Project using LCD 
 ### Team: Dimple & Carlos
@@ -71,13 +76,29 @@ Output: Button input converted to Characters and LCD Backlight color
 
 ![Game Play](https://github.com/dmirpuri/mtec2280/blob/master/game_play.jpg)
 
-![Check Screen](https://github.com/dmirpuri/mtec2280/blob/master/check_screen.jpg)     
+![Check Screen](https://github.com/dmirpuri/mtec2280/blob/master/check_screen.jpg)  
+
+[YouTube Video for LCD Version](https://www.youtube.com/watch?v=_FHUWIDHbyU&feature=youtu.be)   
 
 
 
 ### Serial Version
 Input: Keyboard Input - 4 Characters = w a s d     
 Output: Keyboard input converted to Characters = U D L R (Up, Down, Left, Right)     
-[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)     
+[Arduino Code Serial Version](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_SerialFinal.ino)  
 
 
+
+## Python Project    
+### Team: Dimple & Carlos   
+### Game Title: Glitch Gone Wild   
+
+We continued our Glitch Gone Wild Game and added buzzer tones. The buzzer will activate firstly when the game starts. Then after evaluating the user's combination input, it will buzz again depending whether the input is correct or incorrect.    
+Input: Keyboard Input - 4 Characters = w a s d     
+Output: Keyboard input converted to Characters = U D L R (Up, Down, Left, Right) and buzzer tones.     
+
+[Arduino Serial Code](https://github.com/dmirpuri/mtec2280/blob/master/GlitchGoneWild_PyTone.ino)   
+[Arduino Pitches Header File](https://github.com/dmirpuri/mtec2280/blob/master/pitches.h)   
+[Python Code](https://github.com/dmirpuri/mtec2280/blob/master/GGW_Python.py)   
+
+[YouTube Video for Python Version](https://www.youtube.com/watch?v=NW-rK15e8wE&feature=youtu.be)   
